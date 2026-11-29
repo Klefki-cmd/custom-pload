@@ -39,7 +39,7 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**11 records** — Categories: Compression 3, Installer 1, Jailbreak 1, Manager 1, Mounting 1, Patching 2, Store 1, Utilities & Tools 1.
+**15 records** — Categories: Compression 3, Installer 1, Jailbreak 1, Manager 1, Mounting 1, Networking & Servers 1, Patching 2, Store 1, System & Jailbreak 1, Utilities & Tools 3.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
@@ -55,6 +55,10 @@ The full catalogue as of the last scheduled build:
 | [Kraken Mount](https://github.com/quer3q/kraken-mount) | `v0.4.2` | Mounting | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API. | `2026-11-27` | [Download](https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf) |
 | [Orbit Store](https://github.com/saawant12/orbit-store-ps5) | `v1.9.7` | Store | Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI. | `2026-11-23` | [Download](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf) |
 | [PS5 Dump Forge](https://github.com/quer3q/ps5-dump-forge) | `v0.6.0` | Utilities & Tools | Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095. | `2026-11-26` | [Download](https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf) |
+| [ps5Upload](https://github.com/phantomptr/ps5upload) | `v13.0.6` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone, or browser. Requires the PC companion app. | `2026-11-29` | [Download](https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf) |
+| [KeepAwake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | Keeps the PS5 awake while a game is running - prevents the console from auto-suspending. | `2026-10-09` | [Download](https://github.com/mortyzip/KeepAwake/releases/download/v1.5.0/keepawake_ps5_v1.5.0.elf) |
+| [apr-emu-updater](https://github.com/tsuramatsu1/apr-emu-updater) | `v2.0.6` | Utilities & Tools | PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console. | `2026-08-29` | [Download](https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf) |
+| [kstuff](https://github.com/EchoStretch/kstuff) | `v1.6.7` | System & Jailbreak | All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console. | `2026-01-04` | [Download](https://github.com/EchoStretch/kstuff/releases/download/v1.6.7/kstuff.elf) |
 <!-- PAYLOADS_END -->
 
 `Payload` links to the upstream repository; `Updated` is that release's publish

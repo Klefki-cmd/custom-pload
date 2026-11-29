@@ -1,5 +1,5 @@
 {
-  "name": "Klefki's PS5 Payloads",
+  "name": "Custom PS5 Payloads",
   "icons_url": "icons.json",
   "payloads": [
     {
@@ -166,9 +166,109 @@
       "icon_key": "ps5-dump-forge",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "details_url": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/HEAD/README.md"
+    },
+    {
+      "id": "klfki-ps5upload",
+      "name": "ps5Upload",
+      "filename": "ps5upload-13.0.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone, or browser. Requires the PC companion app.",
+      "version": "v13.0.6",
+      "category": "Networking & Servers",
+      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
+      "last_update": "2026-11-29T03:20:38Z",
+      "author": "phantomptr",
+      "icon_key": "klfki-ps5upload",
+      "source": "https://github.com/phantomptr/ps5upload",
+      "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md"
+    },
+    {
+      "id": "klfki-keepawake",
+      "name": "KeepAwake",
+      "filename": "keepawake_ps5_v1.5.0.elf",
+      "url": "https://github.com/mortyzip/KeepAwake/releases/download/v1.5.0/keepawake_ps5_v1.5.0.elf",
+      "description": "Keeps the PS5 awake while a game is running - prevents the console from auto-suspending.",
+      "version": "v1.5.0",
+      "category": "Utilities & Tools",
+      "checksum": "5ae99eb18cfdc452b93f0d36ab51b3773794014023e9ffd5557263a3a33e7014",
+      "last_update": "2026-10-09T21:28:26Z",
+      "author": "mortyzip",
+      "icon_key": "klfki-keepawake",
+      "source": "https://github.com/mortyzip/keepawake",
+      "details_url": "https://raw.githubusercontent.com/mortyzip/keepawake/HEAD/README.md"
+    },
+    {
+      "id": "klfki-apr-emu-updater",
+      "name": "apr-emu-updater",
+      "filename": "apr_emu_updater_v2.0.6.elf",
+      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
+      "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
+      "version": "v2.0.6",
+      "category": "Utilities & Tools",
+      "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
+      "last_update": "2026-08-29T09:54:19Z",
+      "author": "tsuramatsu1",
+      "icon_key": "klfki-apr-emu-updater",
+      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
+      "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/HEAD/README.md"
+    },
+    {
+      "id": "klfki-kstuff",
+      "name": "kstuff",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff/releases/download/v1.6.7/kstuff.elf",
+      "description": "All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console.",
+      "version": "v1.6.7",
+      "category": "System & Jailbreak",
+      "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
+      "last_update": "2026-01-04T15:55:09Z",
+      "author": "EchoStretch",
+      "icon_key": "klfki-kstuff",
+      "source": "https://github.com/EchoStretch/kstuff",
+      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff/HEAD/README.md"
     }
   ],
   "skipped": [
+    {
+      "url": "https://github.com/drakmor/nanoDNS",
+      "reason": "no asset matching /nanoDNS_.*\\..*\\.elf/ in release 0.4 (assets present: nanodns-ps4.elf, nanodns.elf)"
+    },
+    {
+      "url": "https://github.com/EchoStretch/kstuff-lite",
+      "reason": "no asset matching /kstuff-lite_v.*\\..*.*\\.elf/ in release v1.11 (assets present: kstuff.elf)"
+    },
+    {
+      "url": "https://github.com/drakmor/ShadowMountPlus",
+      "reason": "no asset matching /ShadowMountPlus_.*\\..*beta.*.*\\.elf/ in release 1.7beta12 (assets present: shadowmountplus.elf, ShadowMountPlus_1.7beta12.zip)"
+    },
+    {
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "reason": "no asset matching /WebKit-Autoloader-Installer_v.*\\..*\\..*\\.elf/ in release v0.8.4 (assets present: webkit-autoloader-host_v0.8.4.exe, webkit-autoloader-host_v0.8.4.py, webkit-autoloader-installer_v0.8.4.elf)"
+    },
+    {
+      "url": "https://github.com/etaHEN/etaHEN",
+      "reason": "no asset matching /etaHEN_.*\\..*B\\.bin/ in release 2.5B (assets present: etaHEN-2.5B.bin)"
+    },
+    {
+      "url": "https://github.com/aydencharles/onionHEN",
+      "reason": "no asset matching /onionHEN_v.*\\..*\\..*\\.elf/ in release v0.9.0 (assets present: OnionHEN.elf)"
+    },
+    {
+      "url": "https://github.com/itsPLK/ps5-pkg-manager",
+      "reason": "no asset matching /PKG-Manager_v.*\\..*\\..*\\.elf/ in release v1.5.1 (assets present: pkg-manager_v1.5.1.elf)"
+    },
+    {
+      "url": "https://github.com/owendswang/ps5-web-file-manager",
+      "reason": "no asset matching /ps.*-web-file-manager_v.*\\..*.*\\.elf/ in release v1.15 (assets present: web-file-mgr-v1.15.elf, wfm-7zip-helper.elf)"
+    },
+    {
+      "url": "https://github.com/ps5-payload-dev/elfldr",
+      "reason": "no asset matching /elfldr_v.*\\..*.*\\.elf/ in release v0.28 (assets present: elfldr-ps5.elf)"
+    },
+    {
+      "url": "https://github.com/drakmor/ftpsrv",
+      "reason": "no asset matching /ftpsrv-drakmor.*\\.elf/ in release 1.16-ng-stable (assets present: ftpsrv-ps4.elf, ftpsrv-ps5.elf)"
+    },
     {
       "url": "https://github.com/pegasus-ps5/pegasus-dl",
       "reason": "No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater."
