@@ -151,6 +151,21 @@
       "icon_key": "orbit-store",
       "source": "https://github.com/saawant12/orbit-store-ps5",
       "details_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/HEAD/README.md"
+    },
+    {
+      "id": "ps5-dump-forge",
+      "name": "PS5 Dump Forge",
+      "filename": "ps5-dump-forge-0.6.0-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "description": "Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095.",
+      "version": "v0.6.0",
+      "category": "Utilities & Tools",
+      "checksum": "420265c626d517ed433ecf360092dc28e1061fd0ac29346de488c41cde3ac0d2",
+      "last_update": "2026-11-26T16:25:55Z",
+      "author": "quer3q",
+      "icon_key": "ps5-dump-forge",
+      "source": "https://github.com/quer3q/ps5-dump-forge",
+      "details_url": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/HEAD/README.md"
     }
   ],
   "skipped": [

@@ -34,7 +34,7 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**10 records** — Categories: Compression 3, Installer 1, Jailbreak 1, Manager 1, Mounting 1, Patching 2, Store 1.
+**11 records** — Categories: Compression 3, Installer 1, Jailbreak 1, Manager 1, Mounting 1, Patching 2, Store 1, Utilities & Tools 1.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
@@ -49,6 +49,7 @@ The full catalogue as of the last scheduled build:
 | [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.6` | Patching | Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running. | `2026-11-29` | [Download](https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf) |
 | [Kraken Mount](https://github.com/quer3q/kraken-mount) | `v0.4.2` | Mounting | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API. | `2026-11-27` | [Download](https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf) |
 | [Orbit Store](https://github.com/saawant12/orbit-store-ps5) | `v1.9.7` | Store | Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI. | `2026-11-23` | [Download](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf) |
+| [PS5 Dump Forge](https://github.com/quer3q/ps5-dump-forge) | `v0.6.0` | Utilities & Tools | Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095. | `2026-11-26` | [Download](https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf) |
 <!-- PAYLOADS_END -->
 
 `Payload` links to the upstream repository; `Updated` is that release's publish
