@@ -60,6 +60,7 @@ jobs:
           github|ZiZc3/VI-Patch|vi-patch|VI-Patch|vi-patch\.elf|Patching|Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running.
           github|quer3q/kraken-mount|kraken-mount|Kraken Mount|kraken-mount\.elf|Mounting|Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.
           github|saawant12/orbit-store-ps5|orbit-store|Orbit Store|orbit_store\.elf|Store|Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI.
+          github|quer3q/ps5-dump-forge|ps5-dump-forge|PS5 Dump Forge|ps5-dump-forge-.*-ps5\.elf|Utilities & Tools|Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095.
           "
 
           # Hand-authored records for upstreams that no longer ship an installable
