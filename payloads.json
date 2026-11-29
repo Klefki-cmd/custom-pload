@@ -168,6 +168,141 @@
       "details_url": "https://raw.githubusercontent.com/quer3q/ps5-dump-forge/HEAD/README.md"
     },
     {
+      "id": "klfki-nanodns",
+      "name": "nanoDNS",
+      "filename": "nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "description": "Local DNS proxy server",
+      "version": "0.4",
+      "category": "Networking & Servers",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "last_update": "2026-08-04T18:27:26Z",
+      "author": "drakmor",
+      "icon_key": "klfki-nanodns",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/HEAD/README.md"
+    },
+    {
+      "id": "klfki-kstuff-lite",
+      "name": "kstuff-lite",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
+      "description": "Lite version of kstuff",
+      "version": "v1.11",
+      "category": "System & Jailbreak",
+      "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
+      "last_update": "2026-09-20T19:08:36Z",
+      "author": "EchoStretch",
+      "icon_key": "klfki-kstuff-lite",
+      "source": "https://github.com/EchoStretch/kstuff-lite",
+      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-lite/HEAD/README.md"
+    },
+    {
+      "id": "klfki-shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+      "version": "1.7beta12",
+      "category": "Games",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "last_update": "2026-11-08T20:02:14Z",
+      "author": "drakmor",
+      "icon_key": "klfki-shadowmountplus",
+      "source": "https://github.com/drakmor/ShadowMountPlus",
+      "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/HEAD/README.md"
+    },
+    {
+      "id": "klfki-webkit-autoloader-installer",
+      "name": "WebKit-Autoloader-Installer",
+      "filename": "webkit-autoloader-installer_v0.8.4.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
+      "version": "v0.8.4",
+      "category": "Loaders",
+      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
+      "last_update": "2026-11-23T01:00:21Z",
+      "author": "itsPLK",
+      "icon_key": "klfki-webkit-autoloader-installer",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/HEAD/README.md"
+    },
+    {
+      "id": "klfki-etahen",
+      "name": "etaHEN",
+      "filename": "etaHEN-2.5B.bin",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
+      "description": "AIO HEN payload",
+      "version": "2.5B",
+      "category": "System & Jailbreak",
+      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+      "last_update": "2025-12-25T05:31:40Z",
+      "author": "etaHEN",
+      "icon_key": "klfki-etahen",
+      "source": "https://github.com/etaHEN/etaHEN",
+      "details_url": "https://raw.githubusercontent.com/etaHEN/etaHEN/HEAD/README.md"
+    },
+    {
+      "id": "klfki-onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "version": "v0.9.0",
+      "category": "System & Jailbreak",
+      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
+      "last_update": "2026-10-15T07:42:25Z",
+      "author": "aydencharles",
+      "icon_key": "klfki-onionhen",
+      "source": "https://github.com/aydencharles/onionHEN",
+      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/HEAD/README.md"
+    },
+    {
+      "id": "klfki-pkg-manager",
+      "name": "PKG-Manager",
+      "filename": "pkg-manager_v1.5.1.elf",
+      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
+      "description": "Browse and install PKGs from USB, disc, or SMB shares directly on your PS5",
+      "version": "v1.5.1",
+      "category": "Games",
+      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
+      "last_update": "2026-10-10T15:38:10Z",
+      "author": "itsPLK",
+      "icon_key": "klfki-pkg-manager",
+      "source": "https://github.com/itsPLK/ps5-pkg-manager",
+      "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-pkg-manager/HEAD/README.md"
+    },
+    {
+      "id": "klfki-ps5-web-file-manager",
+      "name": "ps5-web-file-manager",
+      "filename": "web-file-mgr-v1.15.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "description": "A file manager for PS5 with a web UI",
+      "version": "v1.15",
+      "category": "Files & Saves",
+      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+      "last_update": "2026-11-26T14:19:41Z",
+      "author": "owendswang",
+      "icon_key": "klfki-ps5-web-file-manager",
+      "source": "https://github.com/owendswang/ps5-web-file-manager",
+      "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/HEAD/README.md"
+    },
+    {
+      "id": "klfki-elfldr",
+      "name": "elfldr",
+      "filename": "elfldr-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf",
+      "description": "An ELF loader for jailbroken PS5s that accepts payloads on port 9021",
+      "version": "v0.28",
+      "category": "Loaders",
+      "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
+      "last_update": "2026-11-19T22:44:29Z",
+      "author": "ps5-payload-dev",
+      "icon_key": "klfki-elfldr",
+      "source": "https://github.com/ps5-payload-dev/elfldr",
+      "details_url": "https://raw.githubusercontent.com/ps5-payload-dev/elfldr/HEAD/README.md"
+    },
+    {
       "id": "klfki-ps5upload",
       "name": "ps5Upload",
       "filename": "ps5upload-13.0.6.elf",
@@ -181,6 +316,21 @@
       "icon_key": "klfki-ps5upload",
       "source": "https://github.com/phantomptr/ps5upload",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/HEAD/README.md"
+    },
+    {
+      "id": "klfki-ftpsrv-drakmor",
+      "name": "ftpsrv (drakmor fork)",
+      "filename": "ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "description": "drakmor's maintained fork of the ftpsrv FTP server, accepting connections on port 2121.",
+      "version": "1.16-ng-stable",
+      "category": "Networking & Servers",
+      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
+      "last_update": "2026-09-20T20:48:47Z",
+      "author": "drakmor",
+      "icon_key": "klfki-ftpsrv-drakmor",
+      "source": "https://github.com/drakmor/ftpsrv",
+      "details_url": "https://raw.githubusercontent.com/drakmor/ftpsrv/HEAD/README.md"
     },
     {
       "id": "klfki-keepawake",
@@ -229,46 +379,6 @@
     }
   ],
   "skipped": [
-    {
-      "url": "https://github.com/drakmor/nanoDNS",
-      "reason": "no asset matching /nanoDNS_.*\\..*\\.elf/ in release 0.4 (assets present: nanodns-ps4.elf, nanodns.elf)"
-    },
-    {
-      "url": "https://github.com/EchoStretch/kstuff-lite",
-      "reason": "no asset matching /kstuff-lite_v.*\\..*.*\\.elf/ in release v1.11 (assets present: kstuff.elf)"
-    },
-    {
-      "url": "https://github.com/drakmor/ShadowMountPlus",
-      "reason": "no asset matching /ShadowMountPlus_.*\\..*beta.*.*\\.elf/ in release 1.7beta12 (assets present: shadowmountplus.elf, ShadowMountPlus_1.7beta12.zip)"
-    },
-    {
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader",
-      "reason": "no asset matching /WebKit-Autoloader-Installer_v.*\\..*\\..*\\.elf/ in release v0.8.4 (assets present: webkit-autoloader-host_v0.8.4.exe, webkit-autoloader-host_v0.8.4.py, webkit-autoloader-installer_v0.8.4.elf)"
-    },
-    {
-      "url": "https://github.com/etaHEN/etaHEN",
-      "reason": "no asset matching /etaHEN_.*\\..*B\\.bin/ in release 2.5B (assets present: etaHEN-2.5B.bin)"
-    },
-    {
-      "url": "https://github.com/aydencharles/onionHEN",
-      "reason": "no asset matching /onionHEN_v.*\\..*\\..*\\.elf/ in release v0.9.0 (assets present: OnionHEN.elf)"
-    },
-    {
-      "url": "https://github.com/itsPLK/ps5-pkg-manager",
-      "reason": "no asset matching /PKG-Manager_v.*\\..*\\..*\\.elf/ in release v1.5.1 (assets present: pkg-manager_v1.5.1.elf)"
-    },
-    {
-      "url": "https://github.com/owendswang/ps5-web-file-manager",
-      "reason": "no asset matching /ps.*-web-file-manager_v.*\\..*.*\\.elf/ in release v1.15 (assets present: web-file-mgr-v1.15.elf, wfm-7zip-helper.elf)"
-    },
-    {
-      "url": "https://github.com/ps5-payload-dev/elfldr",
-      "reason": "no asset matching /elfldr_v.*\\..*.*\\.elf/ in release v0.28 (assets present: elfldr-ps5.elf)"
-    },
-    {
-      "url": "https://github.com/drakmor/ftpsrv",
-      "reason": "no asset matching /ftpsrv-drakmor.*\\.elf/ in release 1.16-ng-stable (assets present: ftpsrv-ps4.elf, ftpsrv-ps5.elf)"
-    },
     {
       "url": "https://github.com/pegasus-ps5/pegasus-dl",
       "reason": "No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater."
