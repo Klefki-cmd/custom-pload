@@ -16,13 +16,11 @@ Open the Payload Manager dashboard from a phone or PC browser. Sources are
 managed there, not on the console.
 
 1. Go to **Settings → Manage Sources → Add Source**.
-2. Paste `https://Klefki-cmd.github.io/custom-pload/payloads.json` — the GitHub
-   Pages address. This repo is private, so a raw `githubusercontent` link
-   returns 404 for the manager; Pages is the way to serve it.
-3. Enable Pages once in repo **Settings → Pages**: source "Deploy from a
-   branch", branch `main`, root `/`. The catalog files live at the repo root,
-   so Pages serves them as-is.
-4. If the list stays empty, enable third-party payload repositories in Settings.
+2. Paste `https://raw.githubusercontent.com/Klefki-cmd/custom-pload/main/payloads.json`.
+   (This repo must stay **public**: the manager fetches this URL anonymously,
+   and a private repo returns 404 for it. If you ever make it private, serve
+   the catalog through GitHub Pages and use the Pages URL instead.)
+3. If the list stays empty, enable third-party payload repositories in Settings.
 
 Payload Manager matches an installed payload to a catalog entry by its stable
 `id` **plus this source URL** (filename is not a match key). The **Update**
