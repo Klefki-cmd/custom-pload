@@ -61,17 +61,17 @@ jobs:
           github|quer3q/kraken-mount|kraken-mount|Kraken Mount|kraken-mount\.elf|Mounting|Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.
           github|saawant12/orbit-store-ps5|orbit-store|Orbit Store|orbit_store\.elf|Store|Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI.
           github|quer3q/ps5-dump-forge|ps5-dump-forge|PS5 Dump Forge|ps5-dump-forge-.*-ps5\.elf|Utilities & Tools|Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095.
-          github|drakmor/nanoDNS|klfki-nanodns|nanoDNS|nanoDNS_.*\..*\.elf|Networking & Servers|Local DNS proxy server
-          github|EchoStretch/kstuff-lite|klfki-kstuff-lite|kstuff-lite|kstuff-lite_v.*\..*.*\.elf|System & Jailbreak|Lite version of kstuff
-          github|drakmor/ShadowMountPlus|klfki-shadowmountplus|ShadowMountPlus|ShadowMountPlus_.*\..*beta.*.*\.elf|Games|A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.
-          github|itsPLK/ps5-webkit-autoloader|klfki-webkit-autoloader-installer|WebKit-Autoloader-Installer|WebKit-Autoloader-Installer_v.*\..*\..*\.elf|Loaders|Installs WebKit Autoloader on homescreen (FW 7.00-13.60)
-          github|etaHEN/etaHEN|klfki-etahen|etaHEN|etaHEN_.*\..*B\.bin|System & Jailbreak|AIO HEN payload
-          github|aydencharles/onionHEN|klfki-onionhen|onionHEN|onionHEN_v.*\..*\..*\.elf|System & Jailbreak|A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN
-          github|itsPLK/ps5-pkg-manager|klfki-pkg-manager|PKG-Manager|PKG-Manager_v.*\..*\..*\.elf|Games|Browse and install PKGs from USB, disc, or SMB shares directly on your PS5
-          github|owendswang/ps5-web-file-manager|klfki-ps5-web-file-manager|ps5-web-file-manager|ps.*-web-file-manager_v.*\..*.*\.elf|Files & Saves|A file manager for PS5 with a web UI
-          github|ps5-payload-dev/elfldr|klfki-elfldr|elfldr|elfldr_v.*\..*.*\.elf|Loaders|An ELF loader for jailbroken PS5s that accepts payloads on port 9021
+          github|drakmor/nanoDNS|klfki-nanodns|nanoDNS|nanodns\.elf|Networking & Servers|Local DNS proxy server
+          github|EchoStretch/kstuff-lite|klfki-kstuff-lite|kstuff-lite|kstuff\.elf|System & Jailbreak|Lite version of kstuff
+          github|drakmor/ShadowMountPlus|klfki-shadowmountplus|ShadowMountPlus|shadowmountplus\.elf|Games|A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.
+          github|itsPLK/ps5-webkit-autoloader|klfki-webkit-autoloader-installer|WebKit-Autoloader-Installer|webkit-autoloader-installer_.*\.elf|Loaders|Installs WebKit Autoloader on homescreen (FW 7.00-13.60)
+          github|etaHEN/etaHEN|klfki-etahen|etaHEN|etaHEN-.*\.bin|System & Jailbreak|AIO HEN payload
+          github|aydencharles/onionHEN|klfki-onionhen|onionHEN|OnionHEN\.elf|System & Jailbreak|A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN
+          github|itsPLK/ps5-pkg-manager|klfki-pkg-manager|PKG-Manager|pkg-manager_.*\.elf|Games|Browse and install PKGs from USB, disc, or SMB shares directly on your PS5
+          github|owendswang/ps5-web-file-manager|klfki-ps5-web-file-manager|ps5-web-file-manager|web-file-mgr-.*\.elf|Files & Saves|A file manager for PS5 with a web UI
+          github|ps5-payload-dev/elfldr|klfki-elfldr|elfldr|elfldr-ps5\.elf|Loaders|An ELF loader for jailbroken PS5s that accepts payloads on port 9021
           github|phantomptr/ps5upload|klfki-ps5upload|ps5Upload|ps5upload.*\.elf|Networking & Servers|Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone, or browser. Requires the PC companion app.
-          github|drakmor/ftpsrv|klfki-ftpsrv-drakmor|ftpsrv (drakmor fork)|ftpsrv-drakmor.*\.elf|Networking & Servers|drakmor's maintained fork of the ftpsrv FTP server, accepting connections on port 2121.
+          github|drakmor/ftpsrv|klfki-ftpsrv-drakmor|ftpsrv (drakmor fork)|ftpsrv-ps5\.elf|Networking & Servers|drakmor's maintained fork of the ftpsrv FTP server, accepting connections on port 2121.
           github|mortyzip/keepawake|klfki-keepawake|KeepAwake|keepawake_ps5_.*\.elf|Utilities & Tools|Keeps the PS5 awake while a game is running - prevents the console from auto-suspending.
           github|tsuramatsu1/apr-emu-updater|klfki-apr-emu-updater|apr-emu-updater|apr_emu_updater_.*\.elf|Utilities & Tools|PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.
           github|EchoStretch/kstuff|klfki-kstuff|kstuff|kstuff\.elf|System & Jailbreak|All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console.
