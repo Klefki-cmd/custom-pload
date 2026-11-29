@@ -74,7 +74,6 @@ jobs:
           github|drakmor/ftpsrv|klfki-ftpsrv-drakmor|ftpsrv (drakmor fork)|ftpsrv-ps5\.elf|Networking & Servers|drakmor's maintained fork of the ftpsrv FTP server, accepting connections on port 2121.
           github|mortyzip/keepawake|klfki-keepawake|KeepAwake|keepawake_ps5_.*\.elf|Utilities & Tools|Keeps the PS5 awake while a game is running - prevents the console from auto-suspending.
           github|tsuramatsu1/apr-emu-updater|klfki-apr-emu-updater|apr-emu-updater|apr_emu_updater_.*\.elf|Utilities & Tools|PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.
-          github|EchoStretch/kstuff|klfki-kstuff|kstuff|kstuff\.elf|System & Jailbreak|All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console.
           "
 
           # Hand-authored records for upstreams that no longer ship an installable
