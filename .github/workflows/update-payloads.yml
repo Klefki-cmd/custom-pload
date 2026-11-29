@@ -40,10 +40,15 @@ jobs:
           # Payload Manager accepts only .elf/.bin as launchable, so the regex must
           # match the payload binary, never a .pkg / .ffpkg / .ffpfsc / .zip.
           # Entries appear in payloads.json in this order. Add a line to add a payload.
-          # IMPORTANT: id and filename are the console's install/update keys. A payload
-          # installed from this source matches its catalog entry by stable id, and the
-          # update button appears when the catalog version is newer. Changing an id
-          # re-slots the payload; changing the filename breaks in-place matching.
+          # IMPORTANT (verified against ps5-payload-manager source): the console
+          # matches an installed payload to a catalog entry by stable id + the
+          # source URL the user configured. The update button appears when the
+          # catalog version is greater, or versions are equal and checksums
+          # differ. Changing an id re-slots the payload; renaming an asset does
+          # NOT break matching, it only changes the shown filename. Publish ONE
+          # canonical catalog URL: editing the source URL kills update detection
+          # for everything installed from it. Prefix ids with `klfki-` when the
+          # id would collide with an entry in the official repository.
           CATALOG="
           github|juma-sayeh/PS5-Game-Compressor|game-compressor|Game Compressor|game-compressor\.elf|Compression|Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games.
           github|Phoenixx1202/LegacyJB|legacyjb|LegacyJB|LegacyJB\.elf|Jailbreak|PS5 payload that provides a jailbreak service for supported applications.
@@ -51,7 +56,7 @@ jobs:
           github|exFAT2AMPR/exfat2ampr|exfat2ampr|exFAT2AMPR|exfat2ampr\.elf|Compression|Convert PS5 game dumps to AMPR LZ4.
           forgejo@theghostonline.dev|theghostonline/PS5-Game-Updater|ps5-game-updater|PS5 Game Updater|game-updater\.elf|Installer|Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed.
           forgejo@theghostonline.dev|theghostonline/PS5-LZ4-Compression|lz4-compression|LZ4 Compression for PS5|lz4-compression\.elf|Compression|Shrink PS5 games on the console into LZ4 asset packs that APR-EMU reads while the game runs. Every file is checked before anything is deleted.
-          github|illusionyy/ps-patch-system|ps-patch-system|PS Patch System|patch-bundle-loader-prospero\.elf|Patching|App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running.
+          github|illusionyy/ps-patch-system|klfki-ps-patch-system|PS Patch System|patch-bundle-loader-prospero\.elf|Patching|App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running.
           github|ZiZc3/VI-Patch|vi-patch|VI-Patch|vi-patch\.elf|Patching|Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running.
           github|quer3q/kraken-mount|kraken-mount|Kraken Mount|kraken-mount\.elf|Mounting|Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.
           github|saawant12/orbit-store-ps5|orbit-store|Orbit Store|orbit_store\.elf|Store|Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI.
@@ -161,12 +166,24 @@ jobs:
             # the manager uses when two versions compare equal.
             PUBLISHED=$(jq -r '.published_at // ""' "$WORK/rel.json")
 
+            # GitHub release-ID tags (pure digits, e.g. illusionyy/ps-patch-system
+            # uses the numeric release id `38108724867`) are not monotonic: the
+            # manager compares digit runs, so an 11-digit id permanently beats any
+            # future `v1.7.0` tag and updates would stop forever. For such tags,
+            # publish a date-time version `YYYYMMDD.HHMMSS` from published_at:
+            # strictly increasing across releases of any tag format. The raw tag
+            # stays in the job summary.
+            VERSION="$TAG"
+            if printf '%s' "$TAG" | grep -qE '^[0-9]{9,}$' && [ -n "$PUBLISHED" ]; then
+              VERSION=$(date -u -d "$PUBLISHED" +%Y%m%d.%H%M%S)
+            fi
+
             # Author = repo owner; icon_key = stable id (icons live in icons.json).
             OWNER=${REPO%%/*}
 
             # jq builds each entry so every field is JSON-escaped.
             jq -n --arg id "$ID" --arg name "$NAME" --arg filename "$ASSET" \
-               --arg url "$URL" --arg version "$TAG" --arg category "$CATEGORY" \
+               --arg url "$URL" --arg version "$VERSION" --arg category "$CATEGORY" \
                --arg description "$DESC" --arg last_update "$PUBLISHED" \
                --arg checksum "$CHECKSUM" --arg source "$SRC" \
                --arg details_url "$DETAILS" --arg author "$OWNER" \

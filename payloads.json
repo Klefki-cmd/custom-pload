@@ -93,17 +93,17 @@
       "details_url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/raw/branch/main/README.md"
     },
     {
-      "id": "ps-patch-system",
+      "id": "klfki-ps-patch-system",
       "name": "PS Patch System",
       "filename": "patch-bundle-loader-prospero.elf",
       "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
       "description": "App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running.",
-      "version": "38108724867",
+      "version": "20261011.033358",
       "category": "Patching",
       "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
       "last_update": "2026-10-11T03:33:58Z",
       "author": "illusionyy",
-      "icon_key": "ps-patch-system",
+      "icon_key": "klfki-ps-patch-system",
       "source": "https://github.com/illusionyy/ps-patch-system",
       "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/HEAD/README.md"
     },

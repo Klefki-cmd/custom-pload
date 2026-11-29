@@ -19,11 +19,15 @@ managed there, not on the console.
 2. Paste `https://raw.githubusercontent.com/Klefki-cmd/custom-pload/main/payloads.json`.
 3. If the list stays empty, enable third-party payload repositories in Settings.
 
-Payloads installed from this source get the **Update** button when the catalog
-version is newer than the installed one; the catalog matches an installed
-payload by its stable `id`, so ids and filenames never change across versions.
-The description, author, icon and README shown in the dashboard all come from
-this catalog (`details_url` points at each project's README).
+Payload Manager matches an installed payload to a catalog entry by its stable
+`id` **plus this source URL** (filename is not a match key). The **Update**
+button appears when the catalog version is newer, or when the version is equal
+and the checksum differs. Use this exact URL and do not edit it after adding
+the source — changing the URL breaks update detection for everything installed
+from it. Payloads whose project publishes no `.elf` payload are skipped on
+purpose, and every skipped upstream is recorded in `payloads.json` with the
+reason. The description, author, icon and README shown in the dashboard all
+come from this catalog (`details_url` points at each project's README).
 
 ## Payloads
 
@@ -41,7 +45,7 @@ The full catalogue as of the last scheduled build:
 | [exFAT2AMPR](https://github.com/exFAT2AMPR/exfat2ampr) | `v1.104` | Compression | Convert PS5 game dumps to AMPR LZ4. | `2026-10-14` | [Download](https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/exfat2ampr.elf) |
 | [PS5 Game Updater](https://theghostonline.dev/theghostonline/PS5-Game-Updater) | `v1.1.2` | Installer | Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed. | `2026-10-28` | [Download](https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf) |
 | [LZ4 Compression for PS5](https://theghostonline.dev/theghostonline/PS5-LZ4-Compression) | `v1.6.4` | Compression | Shrink PS5 games on the console into LZ4 asset packs that APR-EMU reads while the game runs. Every file is checked before anything is deleted. | `2026-10-26` | [Download](https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf) |
-| [PS Patch System](https://github.com/illusionyy/ps-patch-system) | `38108724867` | Patching | App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running. | `2026-10-11` | [Download](https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf) |
+| [PS Patch System](https://github.com/illusionyy/ps-patch-system) | `20261011.033358` | Patching | App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running. | `2026-10-11` | [Download](https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf) |
 | [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.6` | Patching | Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running. | `2026-11-29` | [Download](https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf) |
 | [Kraken Mount](https://github.com/quer3q/kraken-mount) | `v0.4.2` | Mounting | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API. | `2026-11-27` | [Download](https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf) |
 | [Orbit Store](https://github.com/saawant12/orbit-store-ps5) | `v1.9.7` | Store | Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI. | `2026-11-23` | [Download](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf) |
@@ -73,10 +77,16 @@ sections around them are hand-written and survive every run.
 | Icons | `icons.json` in this repo; each payload's `icon_key` is its stable id. Square SVG/PNG/JPEG data URIs ≤ 12,288 characters. |
 | README table + stats | auto-rendered between the `<!-- STATS_* -->` / `<!-- PAYLOADS_* -->` marker comments. Do not edit inside the markers — the next scheduled build overwrites them. |
 
-An id renamed makes the console treat it as a new payload (losing the slot,
-favorites and autoload entries); an asset renamed fails loudly into the
-skipped list instead of vanishing. A run that produces no payloads refuses to
-overwrite `payloads.json`.
+The console matches an installed payload to a catalog entry by stable `id` plus
+the source URL — not by filename. Renaming an id re-slots the payload (losing
+its slot, favorites and autoload entries); renaming an asset does not break
+the Update button, it only changes the shown filename. Prefix ids with
+`klfki-` when an id would collide with the official repository (e.g.
+`ps-patch-system`), and never edit the published source URL after users add
+it. The workflow normalizes pure-digit release-ID tags (like `38108724867`)
+to a monotonic `YYYYMMDD.HHMMSS` version, because an 11-digit number
+permanently beats any future `v1.7.0`-style tag. A run that produces no
+payloads refuses to overwrite `payloads.json`.
 
 ## Support & suggestions
 
