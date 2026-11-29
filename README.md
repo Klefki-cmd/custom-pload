@@ -17,9 +17,6 @@ managed there, not on the console.
 
 1. Go to **Settings → Manage Sources → Add Source**.
 2. Paste `https://raw.githubusercontent.com/Klefki-cmd/custom-pload/main/payloads.json`.
-   (This repo must stay **public**: the manager fetches this URL anonymously,
-   and a private repo returns 404 for it. If you ever make it private, serve
-   the catalog through GitHub Pages and use the Pages URL instead.)
 3. If the list stays empty, enable third-party payload repositories in Settings.
 
 Payload Manager matches an installed payload to a catalog entry by its stable
