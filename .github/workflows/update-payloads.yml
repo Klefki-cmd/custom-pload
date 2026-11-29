@@ -69,7 +69,6 @@ jobs:
           # asset makes the Payload Manager parser ingest it as a payload, which is
           # exactly what must not happen.
           SKIPPED="
-          github|Phoenixx1202/Spectrum-Library|No ELF payload: release 1.4.9 ships only Void.pkg, a 4-byte placeholder. Nothing Payload Manager can launch.
           github|pegasus-ps5/pegasus-dl|No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater.
           "
 

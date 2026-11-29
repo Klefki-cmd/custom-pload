@@ -62,7 +62,6 @@ Repositories that do not ship an installable `.elf`/`.bin` are recorded under
 
 | Repository | Why skipped |
 | --- | --- |
-| [Phoenixx1202/Spectrum-Library](https://github.com/Phoenixx1202/Spectrum-Library) | No ELF payload: release 1.4.9 ships only Void.pkg, a 4-byte placeholder. Nothing Payload Manager can launch. |
 | [pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) | No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater. |
 
 ## Maintaining
