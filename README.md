@@ -34,7 +34,7 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 4, Utilities & Tools 3.
+**24 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 3, Utilities & Tools 3.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
@@ -63,7 +63,6 @@ The full catalogue as of the last scheduled build:
 | [ftpsrv (drakmor fork)](https://github.com/drakmor/ftpsrv) | `1.16-ng-stable` | Networking & Servers | drakmor's maintained fork of the ftpsrv FTP server, accepting connections on port 2121. | `2026-09-20` | [Download](https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf) |
 | [KeepAwake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | Keeps the PS5 awake while a game is running - prevents the console from auto-suspending. | `2026-10-09` | [Download](https://github.com/mortyzip/KeepAwake/releases/download/v1.5.0/keepawake_ps5_v1.5.0.elf) |
 | [apr-emu-updater](https://github.com/tsuramatsu1/apr-emu-updater) | `v2.0.6` | Utilities & Tools | PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console. | `2026-08-29` | [Download](https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf) |
-| [kstuff](https://github.com/EchoStretch/kstuff) | `v1.6.7` | System & Jailbreak | All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console. | `2026-01-04` | [Download](https://github.com/EchoStretch/kstuff/releases/download/v1.6.7/kstuff.elf) |
 <!-- PAYLOADS_END -->
 
 `Payload` links to the upstream repository; `Updated` is that release's publish

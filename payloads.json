@@ -361,21 +361,6 @@
       "icon_key": "klfki-apr-emu-updater",
       "source": "https://github.com/tsuramatsu1/apr-emu-updater",
       "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/HEAD/README.md"
-    },
-    {
-      "id": "klfki-kstuff",
-      "name": "kstuff",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff/releases/download/v1.6.7/kstuff.elf",
-      "description": "All-in-one homebrew manager payload: install, update, delete FPKG and manage games from a browser UI on the console.",
-      "version": "v1.6.7",
-      "category": "System & Jailbreak",
-      "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
-      "last_update": "2026-01-04T15:55:09Z",
-      "author": "EchoStretch",
-      "icon_key": "klfki-kstuff",
-      "source": "https://github.com/EchoStretch/kstuff",
-      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff/HEAD/README.md"
     }
   ],
   "skipped": [
