@@ -33,12 +33,17 @@ jobs:
           # Payload catalog, one line per payload, fields separated by |:
           #   provider | owner/repo | stable id | display name | asset REGEX | category | description
           # provider is `github`, or `forgejo@HOST` for a self-hosted Forgejo/Gitea.
-          # API, source and README links are derived from the provider.
+          # API, source, author and README links are derived from the provider.
+          # icon_key = stable id; icons live in icons.json.
           # The asset field is a Go regexp (jq `test()`), not an exact filename:
           # a renamed asset fails loudly into the skipped list instead of vanishing.
           # Payload Manager accepts only .elf/.bin as launchable, so the regex must
           # match the payload binary, never a .pkg / .ffpkg / .ffpfsc / .zip.
           # Entries appear in payloads.json in this order. Add a line to add a payload.
+          # IMPORTANT: id and filename are the console's install/update keys. A payload
+          # installed from this source matches its catalog entry by stable id, and the
+          # update button appears when the catalog version is newer. Changing an id
+          # re-slots the payload; changing the filename breaks in-place matching.
           CATALOG="
           github|juma-sayeh/PS5-Game-Compressor|game-compressor|Game Compressor|game-compressor\.elf|Compression|Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games.
           github|Phoenixx1202/LegacyJB|legacyjb|LegacyJB|LegacyJB\.elf|Jailbreak|PS5 payload that provides a jailbreak service for supported applications.
@@ -46,6 +51,10 @@ jobs:
           github|exFAT2AMPR/exfat2ampr|exfat2ampr|exFAT2AMPR|exfat2ampr\.elf|Compression|Convert PS5 game dumps to AMPR LZ4.
           forgejo@theghostonline.dev|theghostonline/PS5-Game-Updater|ps5-game-updater|PS5 Game Updater|game-updater\.elf|Installer|Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed.
           forgejo@theghostonline.dev|theghostonline/PS5-LZ4-Compression|lz4-compression|LZ4 Compression for PS5|lz4-compression\.elf|Compression|Shrink PS5 games on the console into LZ4 asset packs that APR-EMU reads while the game runs. Every file is checked before anything is deleted.
+          github|illusionyy/ps-patch-system|ps-patch-system|PS Patch System|patch-bundle-loader-prospero\.elf|Patching|App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running.
+          github|ZiZc3/VI-Patch|vi-patch|VI-Patch|vi-patch\.elf|Patching|Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running.
+          github|quer3q/kraken-mount|kraken-mount|Kraken Mount|kraken-mount\.elf|Mounting|Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.
+          github|saawant12/orbit-store-ps5|orbit-store|Orbit Store|orbit_store\.elf|Store|Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI.
           "
 
           # Hand-authored records for upstreams that no longer ship an installable
@@ -152,16 +161,20 @@ jobs:
             # the manager uses when two versions compare equal.
             PUBLISHED=$(jq -r '.published_at // ""' "$WORK/rel.json")
 
+            # Author = repo owner; icon_key = stable id (icons live in icons.json).
+            OWNER=${REPO%%/*}
+
             # jq builds each entry so every field is JSON-escaped.
             jq -n --arg id "$ID" --arg name "$NAME" --arg filename "$ASSET" \
                --arg url "$URL" --arg version "$TAG" --arg category "$CATEGORY" \
                --arg description "$DESC" --arg last_update "$PUBLISHED" \
                --arg checksum "$CHECKSUM" --arg source "$SRC" \
-               --arg details_url "$DETAILS" \
+               --arg details_url "$DETAILS" --arg author "$OWNER" \
+               --arg icon_key "$ID" \
                '{id:$id, name:$name, filename:$filename, url:$url,
                  description:$description, version:$version, category:$category,
-                 checksum:$checksum, last_update:$last_update,
-                 source:$source, details_url:$details_url}' >> "$ENTRIES"
+                 checksum:$checksum, last_update:$last_update, author:$author,
+                 icon_key:$icon_key, source:$source, details_url:$details_url}' >> "$ENTRIES"
             echo "- **$ID** $TAG / \`$ASSET\` / checksum \`${CHECKSUM:0:8}\`" >> "$RUN_LOG"
           done <<< "$CATALOG"
 
@@ -184,10 +197,11 @@ jobs:
 
           # jq -s on an empty file yields [], so a clean run keeps "skipped": [].
           # The key order matches what Payload Manager expects; "skipped" is a
-          # top-level key the client ignores.
-          jq -s --arg catalog "My PS5 Payloads" \
+          # top-level key the client ignores. "icons_url" points at icons.json,
+          # committed in this repo and referenced by per-entry icon_key.
+          jq -s --arg catalog "Klefki's PS5 Payloads" --arg icons "icons.json" \
              --argjson skips "$(jq -s '.' "$SKIPS")" \
-             '{name: $catalog, payloads: ., skipped: $skips}' "$ENTRIES" > payloads.json
+             '{name: $catalog, icons_url: $icons, payloads: ., skipped: $skips}' "$ENTRIES" > payloads.json
 
           # Loud CI summary: every catalog line, published or skipped.
           {
@@ -207,11 +221,65 @@ jobs:
 
           cat payloads.json
 
+      - name: Render README table
+        run: |
+          set -eu
+          # Regenerate the two marker blocks in README.md from payloads.json:
+          # STATS (record count + category counts) and PAYLOADS (the full table).
+          # Everything outside the markers is hand-written and survives untouched.
+          python3 - <<'PYEOF'
+          import json, re
+
+          data = json.load(open("payloads.json"))
+          payloads = data["payloads"]
+
+          def esc(s):
+              return s.replace("|", "\\|").replace("\n", " ")
+
+          counts = {}
+          for p in payloads:
+              c = p.get("category") or "Uncategorized"
+              counts[c] = counts.get(c, 0) + 1
+
+          stats = "**%d records** — Categories: %s." % (
+              len(payloads),
+              ", ".join("%s %d" % (c, n) for c, n in sorted(counts.items())),
+          )
+
+          header = "| Payload | Version | Category | Description | Updated | Download |"
+          sep = "| --- | --- | --- | --- | --- | --- |"
+          rows = []
+          for p in payloads:
+              name = p["name"]
+              src = p.get("source", "")
+              ver = p.get("version", "")
+              cat = p.get("category") or "Uncategorized"
+              desc = esc(p.get("description", "")) or "—"
+              upd = p.get("last_update", "")[:10]
+              url = p.get("url", "#")
+              link = "[%s](%s)" % (name, src) if src else name
+              rows.append("| %s | `%s` | %s | %s | `%s` | [Download](%s) |"
+                          % (link, ver, cat, desc, upd, url))
+          block = "\n".join([header, sep] + rows)
+
+          readme = open("README.md", encoding="utf-8").read()
+          # The replacement re-emits the marker comments themselves: without
+          # them the next scheduled build would find nothing to replace.
+          readme = re.sub(r"<!-- STATS_START -->.*?<!-- STATS_END -->",
+                          lambda m: "<!-- STATS_START -->\n" + stats + "\n<!-- STATS_END -->",
+                          readme, flags=re.S)
+          readme = re.sub(r"<!-- PAYLOADS_START -->.*?<!-- PAYLOADS_END -->",
+                          lambda m: "<!-- PAYLOADS_START -->\n" + block + "\n<!-- PAYLOADS_END -->",
+                          readme, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(readme)
+          print("Rendered %d payloads into README.md." % len(payloads))
+          PYEOF
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add payloads.json
+          git add payloads.json README.md
           # Commit first, then rebase, then push. `git pull --rebase` refuses to
           # run against a dirty index, so pulling before committing fails.
-          git diff --staged --quiet || { git commit -m "chore: update payloads.json"; git pull --rebase origin main; git push; }
+          git diff --staged --quiet || { git commit -m "chore: update payloads.json + README"; git pull --rebase origin main; git push; }

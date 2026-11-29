@@ -1,5 +1,6 @@
 {
-  "name": "My PS5 Payloads",
+  "name": "Klefki's PS5 Payloads",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "game-compressor",
@@ -11,6 +12,8 @@
       "category": "Compression",
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "last_update": "2026-08-21T20:44:07Z",
+      "author": "juma-sayeh",
+      "icon_key": "game-compressor",
       "source": "https://github.com/juma-sayeh/PS5-Game-Compressor",
       "details_url": "https://raw.githubusercontent.com/juma-sayeh/PS5-Game-Compressor/HEAD/README.md"
     },
@@ -24,6 +27,8 @@
       "category": "Jailbreak",
       "checksum": "7633372f39a7a6e460f3990b02cd07026f4e5591aefd2509f8c6338f03b8440b",
       "last_update": "2026-09-29T21:35:25Z",
+      "author": "Phoenixx1202",
+      "icon_key": "legacyjb",
       "source": "https://github.com/Phoenixx1202/LegacyJB",
       "details_url": "https://raw.githubusercontent.com/Phoenixx1202/LegacyJB/HEAD/README.md"
     },
@@ -37,6 +42,8 @@
       "category": "Manager",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "last_update": "2026-11-15T07:24:29Z",
+      "author": "notmaj0r",
+      "icon_key": "prospero-manager",
       "source": "https://github.com/notmaj0r/ProsperoMgr",
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/HEAD/README.md"
     },
@@ -50,6 +57,8 @@
       "category": "Compression",
       "checksum": "ffc0956937077c29d7afdf60c9a01b62fa23034d2b50013608139b57f8b90d16",
       "last_update": "2026-10-14T14:03:23Z",
+      "author": "exFAT2AMPR",
+      "icon_key": "exfat2ampr",
       "source": "https://github.com/exFAT2AMPR/exfat2ampr",
       "details_url": "https://raw.githubusercontent.com/exFAT2AMPR/exfat2ampr/HEAD/README.md"
     },
@@ -63,6 +72,8 @@
       "category": "Installer",
       "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
       "last_update": "2026-10-28T00:13:46Z",
+      "author": "theghostonline",
+      "icon_key": "ps5-game-updater",
       "source": "https://theghostonline.dev/theghostonline/PS5-Game-Updater",
       "details_url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater/raw/branch/main/README.md"
     },
@@ -76,8 +87,70 @@
       "category": "Compression",
       "checksum": "a7c1a956ebddfc92851822b7d0e71e22fa98fd69758bc17b77043b338bd495a4",
       "last_update": "2026-10-26T02:34:12Z",
+      "author": "theghostonline",
+      "icon_key": "lz4-compression",
       "source": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression",
       "details_url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/raw/branch/main/README.md"
+    },
+    {
+      "id": "ps-patch-system",
+      "name": "PS Patch System",
+      "filename": "patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "description": "App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running.",
+      "version": "38108724867",
+      "category": "Patching",
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
+      "last_update": "2026-10-11T03:33:58Z",
+      "author": "illusionyy",
+      "icon_key": "ps-patch-system",
+      "source": "https://github.com/illusionyy/ps-patch-system",
+      "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/HEAD/README.md"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf",
+      "description": "Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running.",
+      "version": "v1.6",
+      "category": "Patching",
+      "checksum": "3f62f1ccf8afba62bb2ebb7c8c4de74e0b0584eec1d5e75f4764c7ccbc7facf6",
+      "last_update": "2026-11-29T03:27:19Z",
+      "author": "ZiZc3",
+      "icon_key": "vi-patch",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/HEAD/README.md"
+    },
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "filename": "kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf",
+      "description": "Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.",
+      "version": "v0.4.2",
+      "category": "Mounting",
+      "checksum": "4d4ec0fc2b436d7be3e9d573dc63e6c94c64eac0d72c08aa15fe54446a19201f",
+      "last_update": "2026-11-27T16:52:15Z",
+      "author": "quer3q",
+      "icon_key": "kraken-mount",
+      "source": "https://github.com/quer3q/kraken-mount",
+      "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/HEAD/README.md"
+    },
+    {
+      "id": "orbit-store",
+      "name": "Orbit Store",
+      "filename": "orbit_store.elf",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "description": "Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI.",
+      "version": "v1.9.7",
+      "category": "Store",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
+      "last_update": "2026-11-23T12:19:50Z",
+      "author": "saawant12",
+      "icon_key": "orbit-store",
+      "source": "https://github.com/saawant12/orbit-store-ps5",
+      "details_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/HEAD/README.md"
     }
   ],
   "skipped": [

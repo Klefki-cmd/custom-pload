@@ -1,2 +1,84 @@
 # custom-pload
-Automated pload JSON for manager custom sources
+
+A curated, automated payload catalog for
+[ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager)'s
+[custom repository format](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
+A GitHub Action rebuilds the catalog every 3 hours from the upstream release
+APIs — newest version, SHA-256 checksum, publish date, description, icons.
+No binaries are hosted here: every entry links to an upstream release and
+belongs to its author. Install third-party content at your own risk.
+
+[![Update payloads.json](https://github.com/Klefki-cmd/custom-pload/actions/workflows/update-payloads.yml/badge.svg)](https://github.com/Klefki-cmd/custom-pload/actions/workflows/update-payloads.yml)
+
+## Quick start
+
+Open the Payload Manager dashboard from a phone or PC browser. Sources are
+managed there, not on the console.
+
+1. Go to **Settings → Manage Sources → Add Source**.
+2. Paste `https://raw.githubusercontent.com/Klefki-cmd/custom-pload/main/payloads.json`.
+3. If the list stays empty, enable third-party payload repositories in Settings.
+
+Payloads installed from this source get the **Update** button when the catalog
+version is newer than the installed one; the catalog matches an installed
+payload by its stable `id`, so ids and filenames never change across versions.
+The description, author, icon and README shown in the dashboard all come from
+this catalog (`details_url` points at each project's README).
+
+## Payloads
+
+The full catalogue as of the last scheduled build:
+
+<!-- STATS_START -->
+**10 records** — Categories: Compression 3, Installer 1, Jailbreak 1, Manager 1, Mounting 1, Patching 2, Store 1.
+<!-- STATS_END -->
+<!-- PAYLOADS_START -->
+| Payload | Version | Category | Description | Updated | Download |
+| --- | --- | --- | --- | --- | --- |
+| [Game Compressor](https://github.com/juma-sayeh/PS5-Game-Compressor) | `v1.0.4` | Compression | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games. | `2026-08-21` | [Download](https://github.com/juma-sayeh/PS5-Game-Compressor/releases/download/v1.0.4/game-compressor.elf) |
+| [LegacyJB](https://github.com/Phoenixx1202/LegacyJB) | `1.2.1` | Jailbreak | PS5 payload that provides a jailbreak service for supported applications. | `2026-09-29` | [Download](https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf) |
+| [Prospero Manager](https://github.com/notmaj0r/ProsperoMgr) | `v1.2.1` | Manager | All-In-One manager for your PS5. | `2026-11-15` | [Download](https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf) |
+| [exFAT2AMPR](https://github.com/exFAT2AMPR/exfat2ampr) | `v1.104` | Compression | Convert PS5 game dumps to AMPR LZ4. | `2026-10-14` | [Download](https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/exfat2ampr.elf) |
+| [PS5 Game Updater](https://theghostonline.dev/theghostonline/PS5-Game-Updater) | `v1.1.2` | Installer | Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed. | `2026-10-28` | [Download](https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf) |
+| [LZ4 Compression for PS5](https://theghostonline.dev/theghostonline/PS5-LZ4-Compression) | `v1.6.4` | Compression | Shrink PS5 games on the console into LZ4 asset packs that APR-EMU reads while the game runs. Every file is checked before anything is deleted. | `2026-10-26` | [Download](https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf) |
+| [PS Patch System](https://github.com/illusionyy/ps-patch-system) | `38108724867` | Patching | App patching system for PS4/PS5 games: FPS, resolution and UI patches. Load this first; other patch payloads (e.g. VI-Patch) need it running. | `2026-10-11` | [Download](https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf) |
+| [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.6` | Patching | Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running. | `2026-11-29` | [Download](https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf) |
+| [Kraken Mount](https://github.com/quer3q/kraken-mount) | `v0.4.2` | Mounting | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API. | `2026-11-27` | [Download](https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf) |
+| [Orbit Store](https://github.com/saawant12/orbit-store-ps5) | `v1.9.7` | Store | Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI. | `2026-11-23` | [Download](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf) |
+<!-- PAYLOADS_END -->
+
+`Payload` links to the upstream repository; `Updated` is that release's publish
+date; `Download` is the direct binary URL. Checksums are taken from the
+upstream release (GitHub asset digest / SHA256SUMS), never computed here.
+
+## Skipped upstreams
+
+Repositories that do not ship an installable `.elf`/`.bin` are recorded under
+`skipped` in `payloads.json` with the reason. Current entries:
+
+| Repository | Why skipped |
+| --- | --- |
+| [Phoenixx1202/Spectrum-Library](https://github.com/Phoenixx1202/Spectrum-Library) | No ELF payload: release 1.4.9 ships only Void.pkg, a 4-byte placeholder. Nothing Payload Manager can launch. |
+| [pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) | No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater. |
+
+## Maintaining
+
+`payloads.json`, the stats block and the table above are generated; the
+sections around them are hand-written and survive every run.
+
+| What | Where |
+| --- | --- |
+| Add a payload | one line in `CATALOG` in `.github/workflows/update-payloads.yml` (provider, repo, stable id, display name, asset regex, category, description). Author, icon key, version, checksum, links are derived automatically. |
+| Remove / skip an upstream | move it to `SKIPPED` with a reason, recorded under `skipped` in `payloads.json`. |
+| Icons | `icons.json` in this repo; each payload's `icon_key` is its stable id. Square SVG/PNG/JPEG data URIs ≤ 12,288 characters. |
+| README table + stats | auto-rendered between the `<!-- STATS_* -->` / `<!-- PAYLOADS_* -->` marker comments. Do not edit inside the markers — the next scheduled build overwrites them. |
+
+An id renamed makes the console treat it as a new payload (losing the slot,
+favorites and autoload entries); an asset renamed fails loudly into the
+skipped list instead of vanishing. A run that produces no payloads refuses to
+overwrite `payloads.json`.
+
+## Support & suggestions
+
+Missing a payload, or something wrong with an entry? Report it in the
+[Issues section](https://github.com/Klefki-cmd/custom-pload/issues/new).
