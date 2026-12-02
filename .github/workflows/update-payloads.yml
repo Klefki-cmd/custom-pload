@@ -63,6 +63,7 @@ jobs:
           github|quer3q/ps5-dump-forge|ps5-dump-forge|PS5 Dump Forge|ps5-dump-forge-.*-ps5\.elf|Utilities & Tools|Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095.
           github|drakmor/nanoDNS|klfki-nanodns|nanoDNS|nanodns\.elf|Networking & Servers|Local DNS proxy server
           github|EchoStretch/kstuff-lite|klfki-kstuff-lite|kstuff-lite|kstuff\.elf|System & Jailbreak|Lite version of kstuff
+          github|EchoStretch/kstuff-ng|klfki-kstuff-ng|kstuff-ng|kstuff\.elf|System & Jailbreak|Rewrite of kstuff: all-in-one homebrew manager, install, launch, update, and delete FPKG from a browser UI on the console.
           github|drakmor/ShadowMountPlus|klfki-shadowmountplus|ShadowMountPlus|shadowmountplus\.elf|Games|A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.
           github|itsPLK/ps5-webkit-autoloader|klfki-webkit-autoloader-installer|WebKit-Autoloader-Installer|webkit-autoloader-installer_.*\.elf|Loaders|Installs WebKit Autoloader on homescreen (FW 7.00-13.60)
           github|etaHEN/etaHEN|klfki-etahen|etaHEN|etaHEN-.*\.bin|System & Jailbreak|AIO HEN payload
