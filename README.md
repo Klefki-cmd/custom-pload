@@ -34,7 +34,7 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, S to're 1, System & J'ai lbr eak 4, Utilities & Tools 3.
+**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 4, Utilities & Tools 3.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
@@ -49,7 +49,7 @@ The full catalogue as of the last scheduled build:
 | [VI-Patch](https://github.com/ZiZc3/VI-Patch) | `v1.9.4` | Patching | Patch payload for Grand Theft Auto VI on PS5: 60 FPS, weather fixes, third-person FOV, 720p, ultrawide, unlocked hidden settings. Needs PS Patch System running. | `2026-12-04` | [Download](https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf) |
 | [Kraken Mount](https://github.com/quer3q/kraken-mount) | `v0.4.4` | Mounting | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API. | `2026-12-02` | [Download](https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf) |
 | [Orbit Store](https://github.com/saawant12/orbit-store-ps5) | `v1.9.7` | Store | Homebrew game store for jailbroken PS5: browse, download and install a 3,000+ game catalogue on the console. Free up space, custom link downloads. Runs as an ELF with a browser UI. | `2026-11-23` | [Download](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf) |
-| [PS5 Dump Forge](https://github.com/quer3q/ps5-dump-forge) | `v0.6.1` | Utilities & Tools | Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095. | `2026-11-29` | [Download](https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf) |
+| [PS5 Dump Forge](https://github.com/quer3q/ps5-dump-forge) | `v0.6.2` | Utilities & Tools | Converts and edits PS5 game dumps (folders, exfat, ffpkg, ffpfs, ffpfsc, FPKG, archives) and packs them into zstd or LZ4 asset packs. The web UI opens on port 8095. | `2026-12-05` | [Download](https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf) |
 | [nanoDNS](https://github.com/drakmor/nanoDNS) | `0.4` | Networking & Servers | Local DNS proxy server | `2026-08-04` | [Download](https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf) |
 | [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) | `v1.11` | System & Jailbreak | Lite version of kstuff | `2026-09-20` | [Download](https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf) |
 | [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | `v1.04` | System & Jailbreak | Rewrite of kstuff: all-in-one homebrew manager, install, launch, update, and delete FPKG from a browser UI on the console. | `2026-12-04` | [Download](https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf) |
