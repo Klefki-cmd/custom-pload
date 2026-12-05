@@ -34,7 +34,7 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 4, Utilities & Tools 3.
+**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, S to're 1, System & J'ai lbr eak 4, Utilities & Tools 3.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
@@ -69,15 +69,6 @@ The full catalogue as of the last scheduled build:
 `Payload` links to the upstream repository; `Updated` is that release's publish
 date; `Download` is the direct binary URL. Checksums are taken from the
 upstream release (GitHub asset digest / SHA256SUMS), never computed here.
-
-## Skipped upstreams
-
-Repositories that do not ship an installable `.elf`/`.bin` are recorded under
-`skipped` in `payloads.json` with the reason. Current entries:
-
-| Repository | Why skipped |
-| --- | --- |
-| [pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) | No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater. |
 
 ## Maintaining
 
