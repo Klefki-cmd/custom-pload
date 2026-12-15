@@ -63,6 +63,21 @@
       "details_url": "https://raw.githubusercontent.com/exFAT2AMPR/exfat2ampr/HEAD/README.md"
     },
     {
+      "id": "ps5-game-updater",
+      "name": "PS5 Game Updater",
+      "filename": "game-updater.elf",
+      "url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
+      "description": "Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed.",
+      "version": "v1.1.2",
+      "category": "Installer",
+      "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
+      "last_update": "2026-10-28T00:13:46Z",
+      "author": "theghostonline",
+      "icon_key": "ps5-game-updater",
+      "source": "https://theghostonline.dev/theghostonline/PS5-Game-Updater",
+      "details_url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater/raw/branch/main/README.md"
+    },
+    {
       "id": "lz4-compression",
       "name": "LZ4 Compression for PS5",
       "filename": "lz4-compression.elf",
@@ -111,12 +126,12 @@
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
       "description": "Minimalist PS5 game mounter supporting PKG, folder dumps, zstd, lz4, exFAT and .ffpfsc images. ShadowMountPlus-compatible API.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Mounting",
-      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
-      "last_update": "2026-12-13T11:42:21Z",
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "last_update": "2026-12-14T15:24:34Z",
       "author": "quer3q",
       "icon_key": "kraken-mount",
       "source": "https://github.com/quer3q/kraken-mount",
@@ -364,10 +379,6 @@
     }
   ],
   "skipped": [
-    {
-      "url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater",
-      "reason": "release API returned HTTP 502"
-    },
     {
       "url": "https://github.com/pegasus-ps5/pegasus-dl",
       "reason": "No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater."
