@@ -34,13 +34,12 @@ come from this catalog (`details_url` points at each project's README).
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**25 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Jailbreak 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 4, Utilities & Tools 3.
+**24 records** — Categories: Compression 3, Files & Saves 1, Games 2, Installer 1, Loaders 2, Manager 1, Mounting 1, Networking & Servers 3, Patching 2, Store 1, System & Jailbreak 4, Utilities & Tools 3.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Payload | Version | Category | Description | Updated | Download |
 | --- | --- | --- | --- | --- | --- |
 | [Game Compressor](https://github.com/juma-sayeh/PS5-Game-Compressor) | `v1.0.4` | Compression | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games. | `2026-08-21` | [Download](https://github.com/juma-sayeh/PS5-Game-Compressor/releases/download/v1.0.4/game-compressor.elf) |
-| [LegacyJB](https://github.com/Phoenixx1202/LegacyJB) | `1.2.1` | Jailbreak | PS5 payload that provides a jailbreak service for supported applications. | `2026-09-29` | [Download](https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf) |
 | [Prospero Manager](https://github.com/notmaj0r/ProsperoMgr) | `v1.2.1` | Manager | All-In-One manager for your PS5. | `2026-11-15` | [Download](https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf) |
 | [exFAT2AMPR](https://github.com/exFAT2AMPR/exfat2ampr) | `v1.104` | Compression | Convert PS5 game dumps to AMPR LZ4. | `2026-10-14` | [Download](https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/exfat2ampr.elf) |
 | [PS5 Game Updater](https://theghostonline.dev/theghostonline/PS5-Game-Updater) | `v1.1.2` | Installer | Update your installed PS5 games on the console. Finds the newest official update for each game and installs it, applying a backport when the update needs a newer firmware. No PC needed. | `2026-10-28` | [Download](https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf) |

@@ -18,21 +18,6 @@
       "details_url": "https://raw.githubusercontent.com/juma-sayeh/PS5-Game-Compressor/HEAD/README.md"
     },
     {
-      "id": "legacyjb",
-      "name": "LegacyJB",
-      "filename": "LegacyJB.elf",
-      "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf",
-      "description": "PS5 payload that provides a jailbreak service for supported applications.",
-      "version": "1.2.1",
-      "category": "Jailbreak",
-      "checksum": "7633372f39a7a6e460f3990b02cd07026f4e5591aefd2509f8c6338f03b8440b",
-      "last_update": "2026-09-29T21:35:25Z",
-      "author": "Phoenixx1202",
-      "icon_key": "legacyjb",
-      "source": "https://github.com/Phoenixx1202/LegacyJB",
-      "details_url": "https://raw.githubusercontent.com/Phoenixx1202/LegacyJB/HEAD/README.md"
-    },
-    {
       "id": "prospero-manager",
       "name": "Prospero Manager",
       "filename": "ProsperoMgr.elf",
@@ -379,6 +364,10 @@
     }
   ],
   "skipped": [
+    {
+      "url": "https://github.com/Phoenixx1202/LegacyJB",
+      "reason": "no asset matching /LegacyJB\\.elf/ in release 1.2.3 (assets present: LegacyJB_1.2.3.elf)"
+    },
     {
       "url": "https://github.com/pegasus-ps5/pegasus-dl",
       "reason": "No ELF payload: releases from native-v2.0.3 ship native-release.json/.sig + PPSA99998.ffpfsc. Pegasus DL installs as a native app through its own updater."
