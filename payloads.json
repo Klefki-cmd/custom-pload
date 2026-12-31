@@ -198,21 +198,6 @@
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/HEAD/README.md"
     },
     {
-      "id": "klfki-etahen",
-      "name": "etaHEN",
-      "filename": "etaHEN-2.5B.bin",
-      "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
-      "description": "AIO HEN payload",
-      "version": "2.5B",
-      "category": "System & Jailbreak",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
-      "last_update": "2025-12-25T05:31:40Z",
-      "author": "etaHEN",
-      "icon_key": "klfki-etahen",
-      "source": "https://github.com/etaHEN/etaHEN",
-      "details_url": "https://raw.githubusercontent.com/etaHEN/etaHEN/HEAD/README.md"
-    },
-    {
       "id": "klfki-onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
@@ -275,13 +260,13 @@
     {
       "id": "klfki-ps5upload",
       "name": "ps5Upload",
-      "filename": "ps5upload-14.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "filename": "ps5upload-14.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone, or browser. Requires the PC companion app.",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Networking & Servers",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
-      "last_update": "2026-12-31T04:07:58Z",
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "last_update": "2026-12-31T20:11:21Z",
       "author": "phantomptr",
       "icon_key": "klfki-ps5upload",
       "source": "https://github.com/phantomptr/ps5upload",
@@ -345,6 +330,10 @@
     {
       "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression",
       "reason": "release API returned HTTP 302"
+    },
+    {
+      "url": "https://github.com/etaHEN/etaHEN",
+      "reason": "no asset matching /etaHEN-.*\\.bin/ in release 3.0B (assets present: etaHEN-3.0B.elf)"
     },
     {
       "url": "https://github.com/pegasus-ps5/pegasus-dl",
